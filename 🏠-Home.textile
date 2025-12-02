@@ -1,0 +1,190 @@
+<html>
+<body>
+<!--StartFragment--><h1 data-start="822" data-end="873"><strong data-start="824" data-end="873">Spring Security Template — Documentation Home</strong></h1>
+<p data-start="875" data-end="1066">Bienvenido/a a la documentación oficial del <strong data-start="919" data-end="947">Spring Security Template</strong>, una plantilla de seguridad diseñada para microservicios modernos, escalables y altamente observables construidos con:</p>
+<ul data-start="1068" data-end="1308">
+<li data-start="1068" data-end="1084">
+<p data-start="1070" data-end="1084"><strong data-start="1070" data-end="1082">Java 21+</strong></p>
+</li>
+<li data-start="1085" data-end="1109">
+<p data-start="1087" data-end="1109"><strong data-start="1087" data-end="1107">Spring Boot 3.5+</strong></p>
+</li>
+<li data-start="1110" data-end="1161">
+<p data-start="1112" data-end="1161"><strong data-start="1112" data-end="1159">Hexagonal Architecture / Clean Architecture</strong></p>
+</li>
+<li data-start="1162" data-end="1192">
+<p data-start="1164" data-end="1192"><strong data-start="1164" data-end="1190">JWT con Roles + Scopes</strong></p>
+</li>
+<li data-start="1193" data-end="1223">
+<p data-start="1195" data-end="1223"><strong data-start="1195" data-end="1221">Policies configurables</strong></p>
+</li>
+<li data-start="1224" data-end="1259">
+<p data-start="1226" data-end="1259"><strong data-start="1226" data-end="1257">AOP para cross-cutting real</strong></p>
+</li>
+<li data-start="1260" data-end="1308">
+<p data-start="1262" data-end="1308"><strong data-start="1262" data-end="1308">Logging estructurado y métricas Prometheus</strong></p>
+</li>
+</ul>
+<hr data-start="1310" data-end="1313">
+<h2 data-start="1315" data-end="1330">🎯 Propósito</h2>
+<p data-start="1331" data-end="1473">Este proyecto proporciona una base reusable y flexible para implementar seguridad empresarial en microservicios Java, con un enfoque claro en:</p>
+<ul data-start="1475" data-end="1670">
+<li data-start="1475" data-end="1503">
+<p data-start="1477" data-end="1503">Lógica de dominio limpia</p>
+</li>
+<li data-start="1504" data-end="1526">
+<p data-start="1506" data-end="1526">Casos de uso puros</p>
+</li>
+<li data-start="1527" data-end="1555">
+<p data-start="1529" data-end="1555">Adaptadores desacoplados</p>
+</li>
+<li data-start="1556" data-end="1605">
+<p data-start="1558" data-end="1605">Observabilidad (logging, auditoría, métricas)</p>
+</li>
+<li data-start="1606" data-end="1644">
+<p data-start="1608" data-end="1644">Seguridad moderna basada en tokens</p>
+</li>
+<li data-start="1645" data-end="1670">
+<p data-start="1647" data-end="1670">Testabilidad completa</p>
+</li>
+</ul>
+<hr data-start="1672" data-end="1675">
+<h2 data-start="1677" data-end="1702">📚 Tabla de Contenidos</h2>
+<ol data-start="1704" data-end="2447">
+<li data-start="1704" data-end="1759">
+<p data-start="1707" data-end="1759"><strong data-start="1707" data-end="1757"><a data-start="1709" data-end="1755" class="decorated-link cursor-pointer" rel="noopener">Architecture Overview<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="1760" data-end="1833">
+<p data-start="1763" data-end="1833"><strong data-start="1763" data-end="1831"><a data-start="1765" data-end="1829" class="decorated-link cursor-pointer" rel="noopener">Authentication &amp; Authorization<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="1834" data-end="1895">
+<p data-start="1837" data-end="1895"><strong data-start="1837" data-end="1893"><a data-start="1839" data-end="1891" class="decorated-link cursor-pointer" rel="noopener">Token &amp; Session Policies<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="1896" data-end="1933">
+<p data-start="1899" data-end="1933"><strong data-start="1899" data-end="1931"><a data-start="1901" data-end="1929" class="decorated-link cursor-pointer" rel="noopener">AOP Overview<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="1934" data-end="1991">
+<p data-start="1937" data-end="1991"><strong data-start="1937" data-end="1989"><a data-start="1939" data-end="1987" class="decorated-link cursor-pointer" rel="noopener">UseCase Logging Aspect<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="1992" data-end="2047">
+<p data-start="1995" data-end="2047"><strong data-start="1995" data-end="2045"><a data-start="1997" data-end="2043" class="decorated-link cursor-pointer" rel="noopener">Security Audit Aspect<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2048" data-end="2089">
+<p data-start="2051" data-end="2089"><strong data-start="2051" data-end="2087"><a data-start="2053" data-end="2085" class="decorated-link cursor-pointer" rel="noopener">Metrics Aspect<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2090" data-end="2153">
+<p data-start="2093" data-end="2153"><strong data-start="2093" data-end="2151"><a data-start="2095" data-end="2149" class="decorated-link cursor-pointer" rel="noopener">Security Filters Pipeline<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2154" data-end="2185">
+<p data-start="2157" data-end="2185"><strong data-start="2157" data-end="2183"><a data-start="2159" data-end="2181" class="decorated-link cursor-pointer" rel="noopener">Use Cases<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2186" data-end="2226">
+<p data-start="2190" data-end="2226"><strong data-start="2190" data-end="2224"><a data-start="2192" data-end="2222" class="decorated-link cursor-pointer" rel="noopener">Observability<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2227" data-end="2285">
+<p data-start="2231" data-end="2285"><strong data-start="2231" data-end="2283"><a data-start="2233" data-end="2281" class="decorated-link cursor-pointer" rel="noopener">Extending the Template<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2286" data-end="2332">
+<p data-start="2290" data-end="2332"><strong data-start="2290" data-end="2330"><a data-start="2292" data-end="2328" class="decorated-link cursor-pointer" rel="noopener">Testing Strategy<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2333" data-end="2385">
+<p data-start="2337" data-end="2385"><strong data-start="2337" data-end="2383"><a data-start="2339" data-end="2381" class="decorated-link cursor-pointer" rel="noopener">Directory Structure<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2386" data-end="2406">
+<p data-start="2390" data-end="2406"><strong data-start="2390" data-end="2404"><a data-start="2392" data-end="2402" class="decorated-link cursor-pointer" rel="noopener">FAQ<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+<li data-start="2407" data-end="2447">
+<p data-start="2411" data-end="2447"><strong data-start="2411" data-end="2445"><a data-start="2413" data-end="2443" class="decorated-link cursor-pointer" rel="noopener">Release Notes<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></strong></p>
+</li>
+</ol>
+<hr data-start="2449" data-end="2452">
+<h2 data-start="2454" data-end="2484">🧩 ¿Por qué esta plantilla?</h2>
+<p data-start="2486" data-end="2594">Porque construir seguridad desde cero cada vez es ineficiente y propenso a errores.<br data-start="2569" data-end="2572">
+Esta plantilla ofrece:</p>
+<ul data-start="2596" data-end="2796">
+<li data-start="2596" data-end="2629">
+<p data-start="2598" data-end="2629">Un diseño limpio y mantenible</p>
+</li>
+<li data-start="2630" data-end="2668">
+<p data-start="2632" data-end="2668">Seguridad robusta con JWT + scopes</p>
+</li>
+<li data-start="2669" data-end="2710">
+<p data-start="2671" data-end="2710">Políticas configurables en el dominio</p>
+</li>
+<li data-start="2711" data-end="2751">
+<p data-start="2713" data-end="2751">Observabilidad lista para producción</p>
+</li>
+<li data-start="2752" data-end="2796">
+<p data-start="2754" data-end="2796">Estructura tipo "enterprise" profesional</p>
+</li>
+</ul>
+<hr data-start="2798" data-end="2801">
+<h2 data-start="2803" data-end="2828">🧠 Filosofía Principal</h2>
+<blockquote data-start="2830" data-end="2950">
+<p data-start="2832" data-end="2950"><strong data-start="2832" data-end="2950">La seguridad es una capa transversal, no un parche.<br data-start="2885" data-end="2888">
+Y la arquitectura limpia reduce complejidad, no la oculta.</strong></p>
+</blockquote>
+<hr data-start="2952" data-end="2955">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Área | Tecnología
+-- | --
+Autenticación | JWT (Nimbus)
+Autorización | Roles + Scopes
+Seguridad | Filters + Policies
+Lógica | Domain + Use Cases
+Persistencia | JPA / Redis (opcional)
+Observabilidad | AOP + Prometheus
+Testing | JUnit 5 + Mockito
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+</body>
+</html>
+</div></div>
+<hr data-start="3277" data-end="3280">
+<h2 data-start="3282" data-end="3304">👤 Público objetivo</h2>
+<p data-start="3306" data-end="3339">Esta plantilla está pensada para:</p>
+<ul data-start="3341" data-end="3512">
+<li data-start="3341" data-end="3373">
+<p data-start="3343" data-end="3373">Microservicios empresariales</p>
+</li>
+<li data-start="3374" data-end="3419">
+<p data-start="3376" data-end="3419">Equipos que usan DDD / Clean Architecture</p>
+</li>
+<li data-start="3420" data-end="3460">
+<p data-start="3422" data-end="3460">Arquitectos y desarrolladores senior</p>
+</li>
+<li data-start="3461" data-end="3512">
+<p data-start="3463" data-end="3512">Personas que quieran aprender seguridad moderna</p>
+</li>
+</ul>
+<hr data-start="3514" data-end="3517">
+<h2 data-start="3519" data-end="3537">🚀 Cómo empezar</h2>
+<ol data-start="3539" data-end="3716">
+<li data-start="3539" data-end="3564">
+<p data-start="3542" data-end="3564">Clona el repositorio</p>
+</li>
+<li data-start="3565" data-end="3605">
+<p data-start="3568" data-end="3605">Configura las propiedades del token</p>
+</li>
+<li data-start="3606" data-end="3635">
+<p data-start="3609" data-end="3635">Implementa tus Use Cases</p>
+</li>
+<li data-start="3636" data-end="3660">
+<p data-start="3639" data-end="3660">Añade tus políticas</p>
+</li>
+<li data-start="3661" data-end="3685">
+<p data-start="3664" data-end="3685">Integra los filtros</p>
+</li>
+<li data-start="3686" data-end="3716">
+<p data-start="3689" data-end="3716">Extiende según tu dominio</p>
+</li>
+</ol>
+<hr data-start="3718" data-end="3721">
+<h2 data-start="3723" data-end="3736">⭐ Licencia</h2>
+<p data-start="3738" data-end="3827">Este proyecto es libre y reutilizable para tus microservicios personales o empresariales.</p><!--EndFragment-->
+</body>
+</html>
