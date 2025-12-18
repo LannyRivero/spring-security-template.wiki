@@ -167,6 +167,60 @@ La plantilla utiliza JWT firmados con HMAC o RSA (según configuración).
 * compatible con microservicios
 * fácil de auditar
 
+## 🔑 Gestión de Claves RSA (RsaKeyProvider)
+
+La plantilla define una abstracción específica (`RsaKeyProvider`) responsable de
+proveer el material criptográfico RSA utilizado para la **firma y verificación**
+de tokens JWT.
+
+Esta abstracción actúa como un **puerto de la arquitectura hexagonal**, separando
+la gestión de claves de la lógica de negocio y de los casos de uso.
+
+### 🧱 Rol de RsaKeyProvider en la arquitectura
+
+`RsaKeyProvider` define un contrato mínimo y estable que permite:
+
+- Obtener la **clave privada** para la firma de tokens
+- Obtener la **clave pública** para la verificación
+- Identificar la clave activa mediante un **Key ID (`kid`)**
+
+La aplicación y el dominio **no conocen** cómo ni dónde se almacenan las claves.
+
+### 🔁 Preparado para rotación de claves
+
+El uso obligatorio de un `kid` permite:
+
+- Identificar qué clave firmó un token
+- Soportar múltiples claves activas en el futuro
+- Facilitar rotaciones seguras sin invalidar tokens válidos
+- Integración futura con JWK Sets y Gateways
+
+### 🏗 Implementaciones disponibles
+
+La plantilla incluye múltiples implementaciones de infraestructura:
+
+- **ClasspathRsaKeyProvider**  
+  Usado en perfiles `dev` y `test`.  
+  Carga claves desde el classpath para facilitar desarrollo y testing.
+
+- **FileSystemRsaKeyProvider**  
+  Usado en producción simple.  
+  Carga claves RSA desde ficheros montados en el sistema.
+
+- **KeystoreRsaKeyProvider** *(recomendado)*  
+  Usado en producción enterprise.  
+  Carga claves desde un keystore PKCS12 con validaciones criptográficas estrictas.
+
+La implementación activa se selecciona **por configuración**, no por código.
+
+### ⚙️ Selección del proveedor en producción
+
+```yaml
+security:
+  jwt:
+    key-provider: keystore   # keystore | filesystem
+
+
 ## 🔄 Rotación Segura de Refresh Tokens
 
 La plantilla implementa Refresh Token Rotation, una técnica moderna donde:
