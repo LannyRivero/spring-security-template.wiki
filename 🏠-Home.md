@@ -100,7 +100,24 @@ Esta plantilla está pensada para:
 6. Extiende según tu dominio  
 
 ---
+## 🧭 Cómo leer esta documentación
 
+Si es la primera vez que utilizas la plantilla, te recomendamos seguir este orden:
+
+1. **Architecture Overview**  
+   Para entender la arquitectura hexagonal, la separación de capas y el flujo general de seguridad.
+
+2. **Authentication & Authorization**  
+   Para conocer cómo se implementan la autenticación con JWT y la autorización basada en roles y scopes.
+
+3. **Security Filters Pipeline**  
+   Para comprender el pipeline de filtros de seguridad y cómo se procesan las peticiones entrantes.
+
+Si tu objetivo es **extender la plantilla o integrarla en un proyecto existente**, puedes ir directamente a:
+
+- **Token & Session Pol**
+
+---
 ## ⭐ Licencia
 
 Este proyecto es libre y reutilizable para tus microservicios personales o empresariales.
